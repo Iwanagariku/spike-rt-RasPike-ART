@@ -22,6 +22,8 @@ sdk/workspace/*
 !sdk/workspace/sample00/**
 !sdk/workspace/sample01
 !sdk/workspace/sample01/**
+!sdk/workspace/sample_ultrasonic_fov
+!sdk/workspace/sample_ultrasonic_fov/**
 !sdk/workspace/Makefile
 
 # Ignore build directories under each sdk/workspace project folder
